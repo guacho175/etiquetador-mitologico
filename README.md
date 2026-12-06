@@ -78,3 +78,9 @@ Para ejecutar las pruebas de escritorio desde esa misma carpeta:
 ## Cómo se genera el dataset limpio
 
 El CSV final relaciona la ruta de cada imagen con su clase. El JSON de resumen registra los totales y la distribución por clase. La web descarga estos archivos y las imágenes aceptadas en un ZIP. Escritorio genera una carpeta local y permite actualizar una exportación existente.
+
+## Evaluaciones relacionadas
+
+- [Portafolio de Machine Learning](https://github.com/guacho175/machine-learning-evaluaciones) con las cuatro evaluaciones.
+- [EVA 3 · Entrenamiento y clasificador de escritorio](https://github.com/guacho175/machine-learning-evaluaciones/tree/main/eva3) usa datos preparados en la EVA 2.
+- [EVA 4 · Bestiario mitológico](https://guacho175.github.io/machine-learning-evaluaciones/) ejecuta ese clasificador en el navegador.
