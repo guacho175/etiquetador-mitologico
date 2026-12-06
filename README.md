@@ -81,6 +81,8 @@ El CSV final relaciona la ruta de cada imagen con su clase. El JSON de resumen r
 
 ## Evaluaciones relacionadas
 
+La cabecera del sitio enlaza las tres etapas del Bestiario y marca la evaluación abierta.
+
 - [Proyecto Bestiario mitológico](https://github.com/guacho175/machine-learning-evaluaciones) con las evaluaciones 2, 3 y 4.
 - [EVA 3 · Entrenamiento y clasificador de escritorio](https://github.com/guacho175/machine-learning-evaluaciones/tree/main/eva3) usa datos preparados en la EVA 2.
 - [EVA 4 · Bestiario mitológico](https://guacho175.github.io/machine-learning-evaluaciones/) ejecuta ese clasificador en el navegador.
